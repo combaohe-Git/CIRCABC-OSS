@@ -119,7 +119,7 @@
     "@angular-devkit/core": "19.2.1",
     "@angular/animations": "19.2.1",
     "@angular/cdk": "19.2.2",
-    "@angular/common": "19.2.1",
+    "@angular/common": "20.3.25",
     "@angular/compiler": "19.2.1",
     "@angular/core": "19.2.1",
     "@angular/forms": "19.2.1",
